@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://linkedin.com/in/tanisha-gupta162"><img src="https://img.shields.io/badge/LinkedIn-tanisha--gupta162-0077B6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/tanisha162"><img src="https://img.shields.io/badge/GitHub-tanisha162-38BDF8?style=for-the-badge&logo=github&logoColor=06111F" alt="GitHub" /></a>
-  <a href="mailto:gtanisha162@gmail.com"><img src="https://img.shields.io/badge/Email-gtanisha162@gmail.com-0077B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -144,13 +143,13 @@ I'm a pre-final-year Computer Science student who builds **full-stack applicatio
 
 ---
 
-## 🐍 Contribution Snake
+## 🐰 Contribution Rabbit
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanisha162/tanisha162/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanisha162/tanisha162/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/tanisha162/tanisha162/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanisha162/tanisha162/output/rabbit-contribution-grid-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanisha162/tanisha162/output/rabbit-contribution-grid.svg" />
+    <img alt="A rabbit hopping across my GitHub contribution grid" src="https://raw.githubusercontent.com/tanisha162/tanisha162/output/rabbit-contribution-grid.svg" width="100%" />
   </picture>
 </div>
 
