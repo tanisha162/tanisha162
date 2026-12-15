@@ -33,7 +33,7 @@ I'm a pre-final-year Computer Science student who builds **full-stack applicatio
 <table>
   <tr>
     <td align="center" width="30%">
-      <img src="assets/mascot.svg" alt="Tanisha's blue builder-bot mascot" width="220" />
+      <img src="assets/mascot.svg" alt="Tanisha's blue builder rabbit mascot" width="220" />
     </td>
     <td align="center" width="70%">
       <img src="https://streak-stats.demolab.com/?user=tanisha162&theme=transparent&hide_border=true&background=06111F&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&currStreakLabel=38BDF8&sideNums=E0F2FE&sideLabels=7DD3FC&dates=7DD3FC" alt="GitHub contribution streak" width="100%" />

@@ -1,44 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-labelledby="m-t">
-  <title id="m-t">Blue builder bot mascot</title>
+  <title id="m-t">Blue builder rabbit mascot</title>
   <defs>
-    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#38BDF8"/>
-      <stop offset="1" stop-color="#0077B6"/>
-    </linearGradient>
-    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#06111F"/>
-      <stop offset="1" stop-color="#0A2A4A"/>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E0F2FE"/>
     </linearGradient>
   </defs>
-  <ellipse cx="160" cy="292" rx="80" ry="10" fill="#0077B6" fill-opacity="0.25">
-    <animate attributeName="rx" values="80;64;80" dur="3s" repeatCount="indefinite"/>
+
+  <ellipse cx="160" cy="298" rx="78" ry="9" fill="#0077B6" fill-opacity="0.25">
+    <animate attributeName="rx" values="78;56;78" keyTimes="0;0.5;1" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.25;0.12;0.25" keyTimes="0;0.5;1" dur="1.6s" repeatCount="indefinite"/>
   </ellipse>
+
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3s" repeatCount="indefinite"/>
-    <line x1="160" y1="40" x2="160" y2="66" stroke="#0077B6" stroke-width="6" stroke-linecap="round"/>
-    <circle cx="160" cy="34" r="9" fill="#38BDF8">
-      <animate attributeName="fill-opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
-    </circle>
-    <rect x="46" y="116" width="20" height="52" rx="10" fill="#0077B6"/>
-    <rect x="254" y="116" width="20" height="52" rx="10" fill="#0077B6"/>
-    <rect x="60" y="64" width="200" height="150" rx="44" fill="url(#body)" stroke="#E0F2FE" stroke-width="4"/>
-    <rect x="82" y="88" width="156" height="94" rx="28" fill="url(#screen)"/>
-    <g fill="#38BDF8">
-      <ellipse cx="126" cy="128" rx="14" ry="16">
-        <animate attributeName="ry" values="16;16;2;16;16" keyTimes="0;0.9;0.93;0.96;1" dur="4s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -28;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines=".3 0 .5 1;.5 0 .7 1" dur="1.6s" repeatCount="indefinite"/>
+
+    <!-- tail -->
+    <circle cx="226" cy="252" r="15" fill="#FFFFFF" stroke="#38BDF8" stroke-width="4"/>
+
+    <!-- ears -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-10 128 122;-20 128 122;-10 128 122" dur="1.6s" repeatCount="indefinite"/>
+      <ellipse cx="128" cy="68" rx="20" ry="54" fill="url(#fur)" stroke="#38BDF8" stroke-width="4"/>
+      <ellipse cx="128" cy="72" rx="9" ry="38" fill="#7DD3FC"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="10 192 122;22 192 122;10 192 122" dur="1.6s" repeatCount="indefinite"/>
+      <ellipse cx="192" cy="68" rx="20" ry="54" fill="url(#fur)" stroke="#38BDF8" stroke-width="4"/>
+      <ellipse cx="192" cy="72" rx="9" ry="38" fill="#7DD3FC"/>
+    </g>
+
+    <!-- body -->
+    <ellipse cx="160" cy="242" rx="56" ry="46" fill="url(#fur)" stroke="#38BDF8" stroke-width="4"/>
+    <text x="160" y="250" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="24" font-weight="700" fill="#0077B6">&lt;/&gt;</text>
+
+    <!-- feet -->
+    <ellipse cx="122" cy="284" rx="22" ry="11" fill="url(#fur)" stroke="#38BDF8" stroke-width="4"/>
+    <ellipse cx="198" cy="284" rx="22" ry="11" fill="url(#fur)" stroke="#38BDF8" stroke-width="4"/>
+
+    <!-- head -->
+    <ellipse cx="160" cy="152" rx="72" ry="62" fill="url(#fur)" stroke="#38BDF8" stroke-width="4"/>
+    <circle cx="112" cy="168" r="10" fill="#38BDF8" fill-opacity="0.25"/>
+    <circle cx="208" cy="168" r="10" fill="#38BDF8" fill-opacity="0.25"/>
+
+    <!-- eyes -->
+    <g fill="#06111F">
+      <ellipse cx="134" cy="146" rx="8" ry="10">
+        <animate attributeName="ry" values="10;10;1.5;10;10" keyTimes="0;0.88;0.92;0.96;1" dur="4s" repeatCount="indefinite"/>
       </ellipse>
-      <ellipse cx="194" cy="128" rx="14" ry="16">
-        <animate attributeName="ry" values="16;16;2;16;16" keyTimes="0;0.9;0.93;0.96;1" dur="4s" repeatCount="indefinite"/>
+      <ellipse cx="186" cy="146" rx="8" ry="10">
+        <animate attributeName="ry" values="10;10;1.5;10;10" keyTimes="0;0.88;0.92;0.96;1" dur="4s" repeatCount="indefinite"/>
       </ellipse>
     </g>
-    <path d="M136 156 Q160 174 184 156" fill="none" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
-    <circle cx="100" cy="158" r="7" fill="#E0F2FE" fill-opacity="0.25"/>
-    <circle cx="220" cy="158" r="7" fill="#E0F2FE" fill-opacity="0.25"/>
-    <rect x="104" y="214" width="112" height="56" rx="22" fill="url(#body)" stroke="#E0F2FE" stroke-width="4"/>
-    <text x="160" y="251" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="26" font-weight="700" fill="#06111F">&lt;/&gt;</text>
-    <rect x="76" y="222" width="28" height="14" rx="7" fill="#0077B6"/>
-    <rect x="216" y="222" width="28" height="14" rx="7" fill="#0077B6">
-      <animateTransform attributeName="transform" type="rotate" values="0 244 229;-22 244 229;0 244 229" dur="2s" repeatCount="indefinite"/>
-    </rect>
+    <circle cx="137" cy="142" r="2.6" fill="#FFFFFF"/>
+    <circle cx="189" cy="142" r="2.6" fill="#FFFFFF"/>
+
+    <!-- nose and mouth -->
+    <path d="M152 164 Q160 158 168 164 Q160 174 152 164 Z" fill="#0077B6"/>
+    <path d="M160 172 V178 M160 178 Q150 188 140 180 M160 178 Q170 188 180 180" fill="none" stroke="#0077B6" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- whiskers -->
+    <g stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round">
+      <line x1="112" y1="172" x2="84" y2="166"/>
+      <line x1="112" y1="180" x2="84" y2="184"/>
+      <line x1="208" y1="172" x2="236" y2="166"/>
+      <line x1="208" y1="180" x2="236" y2="184"/>
+    </g>
   </g>
 </svg>
