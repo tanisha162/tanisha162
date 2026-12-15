@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-labelledby="tl-t tl-d">
+  <title id="tl-t">Experience timeline</title>
+  <desc id="tl-d">B.Tech CSE at Jaypee University from Aug 2023, Software Engineering Intern at Traviez Innovations May to Jul 2025, Full Stack Web Developer Intern at MSG Technologies from Aug 2026.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06111F"/>
+      <stop offset="1" stop-color="#0A2A4A"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0077B6"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F3A63"/>
+      <stop offset="1" stop-color="#0A2540"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="1000" height="400" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="1000" height="400" fill="url(#bg)"/>
+    <circle cx="920" cy="40" r="90" fill="#38BDF8" fill-opacity="0.07"/>
+    <circle cx="60" cy="380" r="70" fill="#0077B6" fill-opacity="0.18"/>
+
+    <text x="500" y="46" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="3" fill="url(#title)">MY JOURNEY SO FAR</text>
+
+    <line x1="90" y1="150" x2="910" y2="150" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="6" stroke-linecap="round"/>
+    <line x1="90" y1="150" x2="910" y2="150" stroke="url(#line)" stroke-width="6" stroke-linecap="round" stroke-dasharray="820" stroke-dashoffset="820">
+      <animate attributeName="stroke-dashoffset" values="820;0;0" keyTimes="0;0.35;1" dur="10s" repeatCount="indefinite"/>
+    </line>
+
+    <g>
+      <circle cx="170" cy="150" r="22" fill="#38BDF8" fill-opacity="0.18">
+        <animate attributeName="r" values="14;26;14" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="170" cy="150" r="12" fill="#0077B6" stroke="#38BDF8" stroke-width="3"/>
+      <text x="170" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#38BDF8">Aug 2023</text>
+      <g transform="translate(40 190)">
+        <rect width="260" height="170" rx="14" fill="url(#card)" stroke="#38BDF8" stroke-opacity="0.4"/>
+        <rect width="260" height="5" rx="2.5" fill="url(#line)"/>
+        <text x="20" y="38" font-size="17" font-weight="800" fill="#FFFFFF">B.Tech, CSE</text>
+        <text x="20" y="62" font-size="14" font-weight="600" fill="#38BDF8">Jaypee University</text>
+        <text x="20" y="90" font-size="13" fill="#BAE6FD">Aug 2023 - May 2027</text>
+        <text x="20" y="116" font-size="13" fill="#E0F2FE">CGPA 7.6 / 10</text>
+        <text x="20" y="140" font-size="13" fill="#E0F2FE">DSA, OOP, SDLC fundamentals</text>
+      </g>
+    </g>
+
+    <g>
+      <circle cx="500" cy="150" r="22" fill="#38BDF8" fill-opacity="0.18">
+        <animate attributeName="r" values="14;26;14" dur="3s" begin="1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="500" cy="150" r="12" fill="#0077B6" stroke="#38BDF8" stroke-width="3"/>
+      <text x="500" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#38BDF8">May - Jul 2025</text>
+      <g transform="translate(360 190)">
+        <rect width="280" height="170" rx="14" fill="url(#card)" stroke="#38BDF8" stroke-opacity="0.4"/>
+        <rect width="280" height="5" rx="2.5" fill="url(#line)"/>
+        <text x="20" y="38" font-size="17" font-weight="800" fill="#FFFFFF">Software Engineering Intern</text>
+        <text x="20" y="62" font-size="14" font-weight="600" fill="#38BDF8">Traviez Innovations Pvt. Ltd.</text>
+        <text x="20" y="90" font-size="13" fill="#E0F2FE">Backend APIs for a location-based</text>
+        <text x="20" y="110" font-size="13" fill="#E0F2FE">city guide platform</text>
+        <text x="20" y="134" font-size="13" fill="#E0F2FE">Auth, validation, geo search endpoints</text>
+      </g>
+    </g>
+
+    <g>
+      <circle cx="830" cy="150" r="22" fill="#38BDF8" fill-opacity="0.18">
+        <animate attributeName="r" values="14;26;14" dur="3s" begin="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="830" cy="150" r="12" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3">
+        <animate attributeName="fill" values="#38BDF8;#0077B6;#38BDF8" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="830" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#38BDF8">Aug 2026 - Now</text>
+      <g transform="translate(690 190)">
+        <rect width="280" height="170" rx="14" fill="url(#card)" stroke="#38BDF8" stroke-opacity="0.6"/>
+        <rect width="280" height="5" rx="2.5" fill="url(#line)"/>
+        <text x="20" y="38" font-size="17" font-weight="800" fill="#FFFFFF">Full Stack Web Dev Intern</text>
+        <text x="20" y="62" font-size="14" font-weight="600" fill="#38BDF8">MSG Technologies</text>
+        <text x="20" y="90" font-size="13" fill="#E0F2FE">DeepSeek-R1 + OpenRouter to vector DB</text>
+        <text x="20" y="114" font-size="13" fill="#E0F2FE">Supabase / PostgreSQL data layer</text>
+        <text x="20" y="138" font-size="13" fill="#E0F2FE">REST APIs linking UI and AI services</text>
+      </g>
+    </g>
+
+    <circle r="6" fill="#FFFFFF" cy="150">
+      <animate attributeName="cx" values="90;910;910" keyTimes="0;0.35;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.34;0.36;1" dur="10s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="399" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity="0.35"/>
+</svg>

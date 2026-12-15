@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="hdr-t hdr-d">
+  <title id="hdr-t">Tanisha Gupta - Software and AI Engineer</title>
+  <desc id="hdr-d">Animated blue typing banner cycling through Tanisha's roles and focus areas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06111F"/>
+      <stop offset="0.55" stop-color="#0A2A4A"/>
+      <stop offset="1" stop-color="#0077B6"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0077B6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round"><rect width="1000" height="280" rx="20"/></clipPath>
+
+    <clipPath id="l1"><rect x="60" y="174" width="0" height="44">
+      <animate attributeName="width" values="0;454;454;0;0" keyTimes="0;0.1125;0.225;0.231;1" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="l2"><rect x="60" y="174" width="0" height="44">
+      <animate attributeName="width" values="0;0;571;571;0;0" keyTimes="0;0.25;0.3625;0.475;0.481;1" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="l3"><rect x="60" y="174" width="0" height="44">
+      <animate attributeName="width" values="0;0;672;672;0;0" keyTimes="0;0.5;0.6125;0.725;0.731;1" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="l4"><rect x="60" y="174" width="0" height="44">
+      <animate attributeName="width" values="0;0;622;622;0;0" keyTimes="0;0.75;0.8625;0.975;0.981;1" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1000" height="280" fill="url(#bg)"/>
+    <rect width="1000" height="280" fill="url(#grid)"/>
+
+    <circle cx="880" cy="70" r="70" fill="#38BDF8" fill-opacity="0.10">
+      <animate attributeName="cy" values="70;96;70" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="200" r="38" fill="#0077B6" fill-opacity="0.25">
+      <animate attributeName="cy" values="200;176;200" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950" cy="190" r="22" fill="#38BDF8" fill-opacity="0.18">
+      <animate attributeName="cy" values="190;210;190" dur="6s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="850" y="165" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="110" font-weight="700" fill="url(#nameGrad)" fill-opacity="0.22">&lt;/&gt;
+      <animate attributeName="fill-opacity" values="0.14;0.30;0.14" dur="4s" repeatCount="indefinite"/>
+    </text>
+
+    <circle cx="36" cy="30" r="6" fill="#38BDF8"/>
+    <circle cx="56" cy="30" r="6" fill="#0EA5E9"/>
+    <circle cx="76" cy="30" r="6" fill="#0077B6"/>
+
+    <text x="62" y="82" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#38BDF8" textLength="300" lengthAdjust="spacing">SOFTWARE &amp; AI ENGINEER</text>
+    <text x="60" y="140" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="url(#nameGrad)" textLength="480" lengthAdjust="spacingAndGlyphs">TANISHA GUPTA</text>
+
+    <text x="34" y="204" font-family="'Courier New', Consolas, monospace" font-size="28" font-weight="700" fill="#38BDF8">&gt;</text>
+
+    <g font-family="'Courier New', Consolas, monospace" font-size="28" font-weight="600" fill="#E0F2FE">
+      <text x="60" y="204" clip-path="url(#l1)" textLength="454" lengthAdjust="spacing">Hi there, I'm Tanisha Gupta</text>
+      <text x="60" y="204" clip-path="url(#l2)" textLength="571" lengthAdjust="spacing">Full-Stack Developer &amp; AI Engineer</text>
+      <text x="60" y="204" clip-path="url(#l3)" textLength="672" lengthAdjust="spacing">Building RAG systems &amp; agentic workflows</text>
+      <text x="60" y="204" clip-path="url(#l4)" textLength="622" lengthAdjust="spacing">FastAPI | Supabase | Vector Databases</text>
+    </g>
+
+    <rect x="60" y="178" width="3" height="34" rx="1.5" fill="#38BDF8">
+      <animate attributeName="x" values="60;514;514;60;60;631;631;60;60;732;732;60;60;682;682;60;60" keyTimes="0;0.1125;0.225;0.231;0.25;0.3625;0.475;0.481;0.5;0.6125;0.725;0.731;0.75;0.8625;0.975;0.981;1" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <path fill="url(#waveGrad)" d="M0 252 q125 -26 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V280 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#38BDF8" fill-opacity="0.22" d="M0 262 q125 22 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V280 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="-500 0" to="0 0" dur="12s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="279" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity="0.35"/>
+</svg>
